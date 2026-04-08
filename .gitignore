@@ -114,3 +114,13 @@ via*.json
 
 # firmware file
 !keyboards/keychron/*/firmware/*.bin
+
+# Devenv
+.devenv*
+devenv.local.nix
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
